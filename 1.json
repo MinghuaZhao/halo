@@ -1,0 +1,44 @@
+{
+  "spider": "",
+  "wallpaper": "https://bing.img.run/rand_uhd.php",
+  "sites": [
+    {
+      "key": "js_json",
+      "name": "⚡┃极速┃综合",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "js_m3u8",
+      "name": "⚡┃极速┃M3U8",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod/from/jsm3u8/at/json",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "js_yun",
+      "name": "⚡┃极速┃云端",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod/from/jsyun/at/json",
+      "searchable": 1,
+      "quickSearch": 1
+    }
+  ],
+  "rules": [
+    {
+      "name": "广告过滤",
+      "hosts": ["ad-server.com", "analytics.google.com", "v.jisuzy.com"],
+      "regex": ["#EXT-X-DISCONTINUITY[\\s\\S]*?ad-segment", "url=http", ".m3u8\\?v=", "ad.html"]
+    }
+  ],
+  "hosts": [
+    {
+      "host": "jszyapi.com",
+      "user-agent": "Mozilla/5.0"
+    }
+  ]
+}
